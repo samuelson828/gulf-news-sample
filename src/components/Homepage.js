@@ -8,7 +8,7 @@ function Homepage() {
 
     <Navbar/>
     {/* <Card/> */}
-    <p>this is test</p>
+
     <div className="row justify-content-center align-items-center object-fit: contain">
 
       <div className="col-3 text-center bg-dark text-light rounded">
